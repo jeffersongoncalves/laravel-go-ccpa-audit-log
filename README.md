@@ -2,6 +2,10 @@
 
 # Laravel Go CCPA Audit Log
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ccpa-audit-log?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-ccpa-audit-log/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ccpa-audit-log/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-ccpa-audit-log/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-ccpa-audit-log?style=flat-square)](LICENSE.md)
+
 CCPA audit trail (security and integrity, Cal. Civ. Code §1798.140(e)(2)) for [Laravel for Go](https://go.laravel.com): who viewed, changed, deleted or anonymized personal information. Column names only, never values; append-only and hash-chained in the [laravel-go-privacy](https://github.com/jeffersongoncalves/laravel-go-privacy) engine's `privacy_audit_logs`, so `ccpa:audit-verify` finds an entry altered, removed from the middle or inserted.
 
 Go port of [jeffersongoncalves/laravel-ccpa-audit-log](https://github.com/jeffersongoncalves/laravel-ccpa-audit-log).
